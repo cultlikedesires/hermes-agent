@@ -92,7 +92,10 @@ models-dev-upstream/
 
 # Local editor / agent tooling (machine-specific; keep in global config, not the repo)
 .codex/
-.cursor/
+.cursor/*
+# Version-controlled Cloud Agent environment (repo-managed setup follows branches/PRs)
+!.cursor/environment.json
+!.cursor/install.sh
 .gemini/
 .zed/
 .mcp.json
